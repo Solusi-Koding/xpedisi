@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0A1628"/>
+  <!-- Isometric Precision Cargo Cube -->
+  <path d="M32 11L51 21.5L32 32L13 21.5L32 11Z" fill="#FF4D1C"/>
+  <path d="M13 24.5L30.5 34.2V53L13 43.3V24.5Z" fill="#F6F4EF"/>
+  <path d="M51 24.5L33.5 34.2V53L51 43.3V24.5Z" fill="#CBD5E1"/>
+  <!-- Tape / Forward Dispatch Stripe -->
+  <path d="M22.5 16.2L41.5 26.8L45.5 24.5L26.5 14L22.5 16.2Z" fill="#FFFFFF" fill-opacity="0.9"/>
+</svg>
